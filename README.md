@@ -59,3 +59,8 @@ JWT authentication flow
 Async database operations
 
 Real-world API design
+
+## Contributor
+
+- Kaif – Python Developer Intern  
+  Contributed to backend improvements and documentation.
